@@ -81,6 +81,8 @@ QR code generation is powered by **[qrcode-generator](https://github.com/kazuhik
 
 MIT — see [LICENSE](LICENSE)
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 ---
 
 *QR Code is a registered trademark of [DENSO WAVE INCORPORATED](https://www.denso-wave.com/).*
